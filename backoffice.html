@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/dist/css/style.min.css" />
+    <title>Backoffice</title>
+  </head>
+  <body class="bg-pokemon">
+    <main>
+      <section class="container">
+        <h1 class="text-white bg-dark">Aggiungi il tuo prodotto</h1>
+        <form id="product-form">
+          <div>
+            <label for="name" class="form-label text-white bg-dark mt-2">Nome</label>
+            <input type="text" class="form-control" id="name" placeholder="Inserisci il nome del prodotto" required />
+          </div>
+          <div>
+            <label for="description" class="form-label text-white bg-dark mt-2">Descrizione</label>
+            <textarea class="form-control" id="description" placeholder="Inserisci la descrizione del prodotto" required></textarea>
+          </div>
+          <div>
+            <label for="brand" class="form-label text-white bg-dark mt-2">Brand</label>
+            <input type="text" class="form-control" id="brand" placeholder="Inserisci il brand del prodotto" required />
+          </div>
+          <div>
+            <label for="img" class="form-label text-white bg-dark mt-2">Immagine</label>
+            <input type="text" class="form-control" id="img" placeholder="Inserisci l'immagine del prodotto(URL)" required />
+          </div>
+          <div>
+            <label for="price" class="form-label text-white bg-dark mt-2">Prezzo</label>
+            <input type="number" class="form-control" id="price" placeholder="Inserisci il prezzo del prodotto" required />
+          </div>
+          <button id="submit-btn" type="submit" class="btn btn-primary mt-2">
+            <span>Aggiungi</span>
+          </button>
+          <button type="reset" class="btn btn-secondary mt-2">Reset Campi</button>
+        </form>
+        <button type="button" id="delete-btn" class="btn btn-danger mt-2 d-none">Elimina Prodotto</button>
+      </section>
+    </main>
+    <script src="./assets/backoffice.js"></script>
+  </body>
+</html>
